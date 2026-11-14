@@ -748,5 +748,15 @@
     "channel": "indiozzk",
     "createdAt": "2026-11-11T01:39:54.800Z",
     "updatedAt": "2026-11-11T01:39:54.800Z"
+  },
+  {
+    "id": "4e46dda3-e31b-460a-8c6b-3ae827bfa077",
+    "personagem": "Samurai",
+    "liveUrl": "https://www.twitch.tv/samurai_mexicano",
+    "job": "Japão",
+    "platform": "twitch",
+    "channel": "samurai_mexicano",
+    "createdAt": "2026-11-14T23:19:47.906Z",
+    "updatedAt": "2026-11-14T23:19:47.907Z"
   }
 ]
