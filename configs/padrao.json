@@ -788,5 +788,15 @@
     "channel": "pedrxzrp",
     "createdAt": "2026-12-03T22:46:31.732Z",
     "updatedAt": "2026-12-03T22:46:31.732Z"
+  },
+  {
+    "id": "357be6cc-a40a-409b-a833-bc3cfba33fd7",
+    "personagem": "Rambo",
+    "liveUrl": "https://www.twitch.tv/rambop1_",
+    "job": "Ilegal",
+    "platform": "twitch",
+    "channel": "rambop1_",
+    "createdAt": "2026-12-03T22:50:15.089Z",
+    "updatedAt": "2026-12-03T22:50:15.090Z"
   }
 ]
