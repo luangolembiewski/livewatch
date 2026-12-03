@@ -768,5 +768,15 @@
     "channel": "fenixblackfx",
     "createdAt": "2026-12-03T22:05:14.463Z",
     "updatedAt": "2026-12-03T22:05:14.463Z"
+  },
+  {
+    "id": "a6aeb9fc-01f3-42a2-b0c2-073c10b133c0",
+    "personagem": "Drake",
+    "liveUrl": "https://www.twitch.tv/fpsdrakee",
+    "job": "Montreal",
+    "platform": "twitch",
+    "channel": "fpsdrakee",
+    "createdAt": "2026-12-03T22:43:54.967Z",
+    "updatedAt": "2026-12-03T22:43:54.967Z"
   }
 ]
