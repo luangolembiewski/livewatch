@@ -758,5 +758,15 @@
     "channel": "samurai_mexicano",
     "createdAt": "2026-11-14T23:19:47.906Z",
     "updatedAt": "2026-11-14T23:19:47.907Z"
+  },
+  {
+    "id": "2f6b3fd4-8241-4f1b-b7ec-8fab022d2abb",
+    "personagem": "Fenix",
+    "liveUrl": "https://www.twitch.tv/fenixblackfx",
+    "job": "Ilegal",
+    "platform": "twitch",
+    "channel": "fenixblackfx",
+    "createdAt": "2026-12-03T22:05:14.463Z",
+    "updatedAt": "2026-12-03T22:05:14.463Z"
   }
 ]
