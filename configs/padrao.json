@@ -798,5 +798,15 @@
     "channel": "rambop1_",
     "createdAt": "2026-12-03T22:50:15.089Z",
     "updatedAt": "2026-12-03T22:50:15.090Z"
+  },
+  {
+    "id": "7ff964d2-5e27-446b-bfd9-b6ae6940c583",
+    "personagem": "Toddy",
+    "liveUrl": "https://www.twitch.tv/toddyzxlz",
+    "job": "Ilegal",
+    "platform": "twitch",
+    "channel": "toddyzxlz",
+    "createdAt": "2026-12-04T21:01:57.999Z",
+    "updatedAt": "2026-12-04T21:01:57.999Z"
   }
 ]
