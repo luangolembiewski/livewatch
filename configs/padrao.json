@@ -818,5 +818,15 @@
     "channel": "ak-dumal",
     "createdAt": "2026-12-04T21:17:40.576Z",
     "updatedAt": "2026-12-04T21:17:40.577Z"
+  },
+  {
+    "id": "bce3fe89-5336-4209-bbdf-c88bdc2bf2f7",
+    "personagem": "Freddy",
+    "liveUrl": "https://kick.com/freddylyez",
+    "job": "Ilegal",
+    "platform": "kick",
+    "channel": "freddylyez",
+    "createdAt": "2026-12-04T21:18:22.822Z",
+    "updatedAt": "2026-12-04T21:18:22.822Z"
   }
 ]
