@@ -838,5 +838,15 @@
     "channel": "wagner-x-rpp",
     "createdAt": "2026-12-04T21:19:09.550Z",
     "updatedAt": "2026-12-04T21:19:09.550Z"
+  },
+  {
+    "id": "d5220288-de0b-4590-b763-65213a18a189",
+    "personagem": "gvzureia",
+    "liveUrl": "http://kick.com/gvzureia",
+    "job": "Polícia",
+    "platform": "kick",
+    "channel": "gvzureia",
+    "createdAt": "2026-12-04T22:31:18.001Z",
+    "updatedAt": "2026-12-04T22:31:18.001Z"
   }
 ]
