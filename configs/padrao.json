@@ -808,5 +808,15 @@
     "channel": "toddyzxlz",
     "createdAt": "2026-12-04T21:01:57.999Z",
     "updatedAt": "2026-12-04T21:01:57.999Z"
+  },
+  {
+    "id": "69f52ebb-2c41-4ba8-9ad8-51b3bc5bd74b",
+    "personagem": "AkDumal",
+    "liveUrl": "https://kick.com/ak-dumal",
+    "job": "Ilegal",
+    "platform": "kick",
+    "channel": "ak-dumal",
+    "createdAt": "2026-12-04T21:17:40.576Z",
+    "updatedAt": "2026-12-04T21:17:40.577Z"
   }
 ]
