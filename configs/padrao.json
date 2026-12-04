@@ -848,5 +848,15 @@
     "channel": "gvzureia",
     "createdAt": "2026-12-04T22:31:18.001Z",
     "updatedAt": "2026-12-04T22:31:18.001Z"
+  },
+  {
+    "id": "56481026-61e6-4cf8-b891-722700399db4",
+    "personagem": "Dylan",
+    "liveUrl": "https://www.twitch.tv/eradylan",
+    "job": "Olanda",
+    "platform": "twitch",
+    "channel": "eradylan",
+    "createdAt": "2026-12-04T22:32:05.305Z",
+    "updatedAt": "2026-12-04T22:32:05.306Z"
   }
 ]
