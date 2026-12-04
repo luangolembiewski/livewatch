@@ -828,5 +828,15 @@
     "channel": "freddylyez",
     "createdAt": "2026-12-04T21:18:22.822Z",
     "updatedAt": "2026-12-04T21:18:22.822Z"
+  },
+  {
+    "id": "bb10181d-d8a4-4b0c-b492-f94c7cb66fd3",
+    "personagem": "Wagner",
+    "liveUrl": "https://kick.com/wagner-x-rpp",
+    "job": "Ville",
+    "platform": "kick",
+    "channel": "wagner-x-rpp",
+    "createdAt": "2026-12-04T21:19:09.550Z",
+    "updatedAt": "2026-12-04T21:19:09.550Z"
   }
 ]
