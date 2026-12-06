@@ -858,5 +858,15 @@
     "channel": "eradylan",
     "createdAt": "2026-12-04T22:32:05.305Z",
     "updatedAt": "2026-12-04T22:32:05.306Z"
+  },
+  {
+    "id": "8fa09245-ccee-4e54-b101-78845c5df0cc",
+    "personagem": "Zezin",
+    "liveUrl": "https://kick.com/zezin-souto",
+    "job": "Hospital",
+    "platform": "kick",
+    "channel": "zezin-souto",
+    "createdAt": "2026-12-06T05:41:02.923Z",
+    "updatedAt": "2026-12-06T05:41:02.923Z"
   }
 ]
