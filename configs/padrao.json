@@ -868,5 +868,15 @@
     "channel": "zezin-souto",
     "createdAt": "2026-12-06T05:41:02.923Z",
     "updatedAt": "2026-12-06T05:41:02.923Z"
+  },
+  {
+    "id": "bef6938c-4a4a-4918-88d4-c37889ba25de",
+    "personagem": "gabeex",
+    "liveUrl": "https://www.twitch.tv/c_gabeex",
+    "job": "Polícia",
+    "platform": "twitch",
+    "channel": "c_gabeex",
+    "createdAt": "2026-12-07T14:19:29.157Z",
+    "updatedAt": "2026-12-07T14:19:29.157Z"
   }
 ]
