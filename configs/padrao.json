@@ -878,5 +878,15 @@
     "channel": "c_gabeex",
     "createdAt": "2026-12-07T14:19:29.157Z",
     "updatedAt": "2026-12-07T14:19:29.157Z"
+  },
+  {
+    "id": "252ff0e6-743e-48ac-9f93-c722a9f063cd",
+    "personagem": "hellenrp",
+    "liveUrl": "https://kick.com/hellenrp",
+    "job": "Prefeitura",
+    "platform": "kick",
+    "channel": "hellenrp",
+    "createdAt": "2026-12-08T03:41:44.984Z",
+    "updatedAt": "2026-12-08T03:41:44.984Z"
   }
 ]
